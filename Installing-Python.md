@@ -1,6 +1,7 @@
 All the labs and assignments in this course are Python-based. This page provides information about configuring Python on your machine.
 
-**Step 0** The IPython notebook runs in the browser, and works best in Google Chrome. You probably want to use Chrome for assignments in this course
+**Step 0** 
+The IPython notebook runs in the browser, and works best in Google Chrome. You probably want to use Chrome for assignments in this course
 
 ## Recommended Method: Anaconda
 
