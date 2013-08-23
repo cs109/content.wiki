@@ -20,13 +20,19 @@ unset PYTHONPATH
 Python 2.7.5 |Anaconda 1.6.1 (x86_64)| (default, Jun 28 2013, 22:20:13) 
 ```
 If `Anaconda` doesn't appear on the first line, you are using a different version of Python. Make sure that you correctly set the PATH in the previous step (`which python` should return the version of Python in the anaconda folder)
-1. Test out the IPython notebook: open a Terminal window, and type `ipython notebook`. A new browser window should pop up. Click `New Notebook` to create a new notebook file
+1. Test out the IPython notebook: open a Terminal window, and type `ipython notebook`. A new browser window should pop up. 
+![Ipython notebook on Macs](http://imgur.com/2eQxCxd)
+1. Click `New Notebook` to create a new notebook file
+![A new notebook](http://imgur.com/3S0G0ST)
 1. Update IPython to the newest version by typing `conda update ipython` at the command line
 
 ### Windows Users
 1. Download the [appropriate version](http://continuum.io/downloads) of Anaconda
 1. Follow the instructions on that page to run the installer. This will create a directory at `C:\Anaconda`
-1. Test it out: start the Anaconda launcher, which you can find in `C:\Anaconda` or, in the Start menu. Start the IPython notebook. A new browser window should open. Click `New Notebook`, which should open a new page.
+1. Test it out: start the Anaconda launcher, which you can find in `C:\Anaconda` or, in the Start menu. Start the IPython notebook. A new browser window should open. 
+![IPython Notebook on Windows](http://imgur.com/GvqVI3a)
+1. Click `New Notebook`, which should open a new page.
+![A new notebook](http://imgur.com/3S0G0ST)
 1. Update IPython to the newest version by opening a command prompt, and typing `conda update ipython`
 
 
