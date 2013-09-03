@@ -61,3 +61,15 @@ You are probably loading a different copy of numpy that is incompatible with Ana
 
 **Solution**
 See the above item to find your `.bash_profile`, `.profile`, or `.bashrc` file. Open it, and add the line `unset PYTHONPATH` at the end. Close the file, open a new terminal window, type `source ~/.profile` (or whatever file you just edited), and try again.
+***
+
+**Problem**
+Under Windows, you receive an error message similar to the following: "'pip' is not recognized as an internal or external command, operable program or batch file."
+
+**Reason**
+The correct Anaconda paths might not be present in your PATH variable, or Anaconda might not have installed correctly.
+
+**Solution**
+Ensure the Anaconda directories to your path environment variable ("/Program Files/Anaconda" and "C:\Program Files\Anaconda\Scripts").  See [this page](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them) for details.
+
+If this does not correct the problem, reinstall Anaconda.
