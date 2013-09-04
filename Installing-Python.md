@@ -70,6 +70,6 @@ Under Windows, you receive an error message similar to the following: "'pip' is 
 The correct Anaconda paths might not be present in your PATH variable, or Anaconda might not have installed correctly.
 
 **Solution**
-Ensure the Anaconda directories to your path environment variable ("/Program Files/Anaconda" and "C:\Program Files\Anaconda\Scripts").  See [this page](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them) for details.
+Ensure the Anaconda directories to your path environment variable ("\Anaconda" and "\Anaconda\Scripts").  See [this page](http://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them) for details.
 
 If this does not correct the problem, reinstall Anaconda.
