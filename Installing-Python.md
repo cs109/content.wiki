@@ -21,7 +21,7 @@ If `Anaconda` doesn't appear on the first line, you are using a different versio
 1. Update IPython to the newest version by typing `conda update ipython` at the command line
 
 ### Windows Users
-1. Downlod the [appropriate version](http://continuum.io/downloads) of Anaconda
+1. Download the [appropriate version](http://continuum.io/downloads) of Anaconda
 1. Follow the instructions on that page to run the installer. This will create a directory at `C:\Anaconda`
 1. Test it out: start the Anaconda launcher, which you can find in `C:\Anaconda` or, in the Start menu. Start the IPython notebook. A new browser window should open. 
 1. Click `New Notebook`, which should open a new page.
