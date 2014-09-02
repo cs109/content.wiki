@@ -35,7 +35,7 @@ Anaconda includes most of the libraries we will use in this course, but you will
 1. [Seaborn](http://web.stanford.edu/~mwaskom/software/seaborn/)
 1. [MrJob](http://pythonhosted.org/mrjob/)
 
-The recommended way to install these packages is to run `pip install BeautifulSoup mrjob pattern` on the command line. If this doesn't work, you can download the source code, and run `python setup.py install` from the source code directory. On Unix machines, either of these commands may require `sudo` (i.e. `sudo pip install...` or `sudo python`)
+The recommended way to install these packages is to run `pip install BeautifulSoup mrjob pattern seaborn` on the command line. If this doesn't work, you can download the source code, and run `python setup.py install` from the source code directory. On Unix machines, either of these commands may require `sudo` (i.e. `sudo pip install...` or `sudo python`)
 
 ## Opening IPython Notebooks
 To view an IPython notebook, you must first start the IPython notebook server in the directory where the file lives. Simply navigate to this directory at the command prompt, and type `ipython notebook`. This will open a browser window, listing all the `ipynb` files in that directory.
