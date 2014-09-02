@@ -32,6 +32,7 @@ Anaconda includes most of the libraries we will use in this course, but you will
 
 1. [BeautifulSoup](http://www.crummy.com/software/BeautifulSoup/)
 1. [Pattern](http://www.clips.ua.ac.be/pattern)
+1. [Seaborn](http://web.stanford.edu/~mwaskom/software/seaborn/)
 1. [MrJob](http://pythonhosted.org/mrjob/)
 
 The recommended way to install these packages is to run `pip install BeautifulSoup mrjob pattern` on the command line. If this doesn't work, you can download the source code, and run `python setup.py install` from the source code directory. On Unix machines, either of these commands may require `sudo` (i.e. `sudo pip install...` or `sudo python`)
