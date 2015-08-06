@@ -45,6 +45,14 @@ The recommended way to install these packages is to run `pip install BeautifulSo
 ## Opening IPython Notebooks
 To view an IPython notebook, you must first start the IPython notebook server in the directory where the file lives. Simply navigate to this directory at the command prompt, and type `ipython notebook`. This will open a browser window, listing all the `ipynb` files in that directory.
 
+## Updating from older Anaconda versions
+You can easily update to the latest Anaconda version by updating conda, then Anaconda as follows:
+
+```
+conda update conda
+conda update anaconda
+```
+
 ##Troubleshooting
 
 **Problem**
