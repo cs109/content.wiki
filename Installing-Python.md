@@ -1,5 +1,7 @@
 All the labs and assignments in this course are Python-based. This page provides information about configuring Python on your machine.
 
+Also see: http://docs.continuum.io/anaconda/install
+
 **Step 0** 
 The IPython notebook runs in the browser, and works best in Google Chrome. You probably want to use Chrome for assignments in this course
 
@@ -26,6 +28,8 @@ If `Anaconda` doesn't appear on the first line, you are using a different versio
 1. Test it out: start the Anaconda launcher, which you can find in `C:\Anaconda` or, in the Start menu. Start the IPython notebook. A new browser window should open. 
 1. Click `New Notebook`, which should open a new page.
 1. Update IPython to the newest version by opening a command prompt, and typing `conda update ipython`
+
+If you did not add Anaconda to your path, be sure to use the full path to the python and ipython executables, such as `/anaconda/bin/python`.
 
 ## Installing additional libraries
 Anaconda includes most of the libraries we will use in this course, but you will need to install a few extra ones:
